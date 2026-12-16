@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0B4C38">
-<title>Plyfold</title>
-<meta name="description" content="Plyfold — أدوات PDF على تليفونك. Plyfold — PDF tools on your phone.">
+<title>Sheaf</title>
+<meta name="description" content="Sheaf — 26 أدوات PDF على تليفونك. Sheaf — 26 PDF tools on your phone, offline.">
 <style>
 :root{
   --bg:#F3F6F4; --card:#FFFFFF; --ink:#10201A; --muted:#63766D; --line:#E1E8E4;
@@ -15,28 +15,28 @@
 *{box-sizing:border-box}
 html,body{margin:0;padding:0;background:var(--bg);color:var(--ink)}
 body{font-family:"Noto Naskh Arabic","Segoe UI",Roboto,system-ui,-apple-system,sans-serif;
-  line-height:1.6;-webkit-font-smoothing:antialiased}
+  line-height:1.65;-webkit-font-smoothing:antialiased}
 html[lang="en"] body{font-family:"Segoe UI",Roboto,system-ui,-apple-system,sans-serif}
 a{color:inherit}
 .wrap{max-width:760px;margin:0 auto;padding:0 18px}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0 6px}
 .brand{display:flex;align-items:center;gap:10px;font-weight:700}
-.brand img{width:38px;height:38px;border-radius:11px;display:block}
-.brand .nm{font-size:18px;letter-spacing:.2px}
+.brand img{width:40px;height:40px;border-radius:12px;display:block}
+.brand .nm{font-size:19px;letter-spacing:.2px}
 .brand .ver{font-size:12px;color:var(--muted);font-weight:600}
 .lang{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 16px;font-size:14px;
   font-family:inherit;font-weight:600;color:var(--green-d);cursor:pointer}
 .lang:active{transform:scale(.97)}
-.hero{text-align:center;position:relative;overflow:hidden;margin-top:14px;border-radius:26px;padding:30px 24px 26px;
+.hero{position:relative;overflow:hidden;margin-top:14px;border-radius:26px;padding:30px 24px 26px;text-align:center;
   background:linear-gradient(160deg,#0F6B4F 0%,#0B4C38 55%,#083B2C 100%);color:#fff;box-shadow:var(--shadow)}
 .hero:after{content:"";position:absolute;inset:auto -60px -90px auto;width:280px;height:280px;border-radius:50%;
   background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.16),rgba(255,255,255,0) 70%)}
-.hero .ico{width:78px;height:78px;border-radius:22px;background:rgba(255,255,255,.14);padding:9px;
+.hero .ico{width:82px;height:82px;border-radius:23px;background:rgba(255,255,255,.14);padding:9px;margin:0 auto;
   box-shadow:0 8px 24px rgba(0,0,0,.18)}
-.hero .ico img{width:100%;height:100%;display:block;border-radius:16px}
-.hero h1{margin:16px 0 4px;font-size:31px;letter-spacing:.3px}
-.hero .tag{margin:0;font-size:15.5px;opacity:.92;max-width:34ch}
-.hero .tag2{margin:8px 0 0;font-size:14px;opacity:.78}
+.hero .ico img{width:100%;height:100%;display:block;border-radius:17px}
+.hero h1{margin:16px 0 4px;font-size:32px;letter-spacing:.3px}
+.hero .tag{margin:0 auto;font-size:15.5px;opacity:.93;max-width:36ch}
+.hero .tag2{margin:8px auto 0;font-size:14px;opacity:.78;max-width:40ch}
 .cta{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:22px;width:100%;
   background:#fff;color:var(--green-d);border:0;border-radius:16px;padding:17px 20px;
   font-size:17px;font-weight:800;font-family:inherit;text-decoration:none;cursor:pointer;
@@ -44,36 +44,33 @@ a{color:inherit}
 .cta:active{transform:scale(.99)}
 .cta svg{flex:none}
 .meta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:12px;font-size:12.5px;opacity:.82}
-.sect{margin:30px 0 12px;font-size:14px;font-weight:700;color:var(--green-d);letter-spacing:.2px}
+.sect{margin:32px 0 12px;font-size:15px;font-weight:700;color:var(--green-d);letter-spacing:.2px}
 .sect small{display:block;font-weight:400;color:var(--muted);font-size:13px;margin-top:2px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-@media(min-width:620px){.grid{grid-template-columns:1fr 1fr 1fr}}
-.f{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);
-  border-radius:14px;padding:12px}
-.f .i{flex:none;width:34px;height:34px;border-radius:10px;background:var(--green-l);color:var(--green-d);
+.grid{display:grid;grid-template-columns:1fr;gap:10px}
+@media(min-width:620px){.grid{grid-template-columns:1fr 1fr}}
+.f{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);
+  border-radius:16px;padding:13px 14px}
+.f .i{flex:none;width:36px;height:36px;border-radius:11px;background:var(--green-l);color:var(--green-d);
   display:grid;place-items:center}
-.f b{display:block;font-size:14px;font-weight:700;line-height:1.35}
-.f span{font-size:12px;color:var(--muted);line-height:1.45}
-.plus{margin-top:8px;border-radius:22px;padding:22px;background:var(--gold-l);border:1px solid #F1E2B6;box-shadow:var(--shadow)}
-.plus h3{margin:0;font-size:21px;color:#6B4E00}
-.plus .pr{display:flex;align-items:baseline;gap:8px;margin:6px 0 14px}
-.plus .pr b{font-size:30px;color:#6B4E00}
-.plus .pr span{font-size:13px;color:#7A5B00}
-.plus ul{margin:0;padding-inline-start:20px;font-size:14px;line-height:1.95;color:#4A3A00}
+.f b{display:block;font-size:14.5px;font-weight:700;line-height:1.35}
+.f span{font-size:12.5px;color:var(--muted);line-height:1.55;display:block;margin-top:2px}
+.plus{margin-top:8px;border-radius:22px;padding:24px;background:var(--gold-l);border:1px solid #F1E2B6;box-shadow:var(--shadow)}
+.plus .lead{font-size:15px;line-height:1.8;color:#4A3A00;margin:0 0 14px}
+.plus h3{margin:0 0 6px;font-size:21px;color:#6B4E00}
+.plus ul{margin:10px 0 0;padding-inline-start:20px;font-size:14px;line-height:1.95;color:#4A3A00}
 .plus ul li::marker{color:var(--gold)}
+.plus .pr{display:flex;align-items:baseline;gap:8px;margin:16px 0 0}
+.plus .pr b{font-size:31px;color:#6B4E00}
+.plus .pr span{font-size:13px;color:#7A5B00}
 .tg{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:16px;width:100%;
   background:#229ED9;color:#fff;border:0;border-radius:15px;padding:15px;font-size:15.5px;
   font-weight:700;font-family:inherit;text-decoration:none;cursor:pointer}
 .tg:active{transform:scale(.99)}
 .pay{margin-top:10px;font-size:13px;color:#6B5A20;text-align:center}
-.steps{counter-reset:s;margin:0;padding:0;list-style:none}
-.steps li{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;
-  padding:14px 16px 14px 16px;margin-bottom:10px;font-size:14px}
-.steps li:before{counter-increment:s;content:counter(s);position:absolute;inset-inline-start:-0px;top:-8px;
-  background:var(--green);color:#fff;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;
-  font-size:12.5px;font-weight:700}
-.steps li{padding-inline-start:38px}
-.steps li:before{inset-inline-start:8px;top:14px}
+.faq{margin:0;padding:0;list-style:none}
+.faq li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px}
+.faq b{display:block;font-size:14px;margin-bottom:4px}
+.faq span{font-size:13.5px;color:var(--muted);line-height:1.7}
 .support{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);
   border-radius:16px;padding:16px}
 .support .i{flex:none;width:44px;height:44px;border-radius:14px;background:#E8F6FE;color:#229ED9;display:grid;place-items:center}
@@ -91,10 +88,8 @@ a{color:inherit}
 <div class="wrap" id="app"></div>
 <script>
 (function () {
-  var APK = 'plyfold-1.2.0.apk';
-  var APK_SIZE = '661 KB';
-  var APK_SIZE_AR = '661 ك.ب';
-  var VERSION = '1.2.0';
+  var APK = 'sheaf-2.0.0.apk';
+  var VERSION = '2.0.0';
   var TG = 'https://t.me/hazem_py';
 
   var I = {
@@ -112,7 +107,18 @@ a{color:inherit}
     toimg: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 15l5-4 4 3 3-2 6 5"/><path d="M15 4v5h5"/>',
     text: '<path d="M6 4h12v16H6z"/><path d="M9 9h6M9 13h6M9 17h4"/>',
     lock: '<rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/>',
-    unlock: '<rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 7-2.6"/>'
+    unlock: '<rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 7-2.6"/>',
+    pen: '<path d="M4 20l4-1 10-10a2.5 2.5 0 0 0-3.5-3.5L4.5 15.5z"/><path d="M14 6l4 4"/>',
+    text2: '<path d="M5 5h14"/><path d="M12 5v14"/><path d="M8 19h8"/>',
+    image2: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 15l5-4 4 3 3-2 6 5"/><circle cx="9" cy="9" r="1.6"/>',
+    hl: '<path d="M4 20h16"/><path d="M7 16l8-8 3 3-8 8H7z"/>',
+    redact: '<rect x="3" y="7" width="18" height="10" rx="2"/><path d="M6 12h12"/>',
+    imgs: '<rect x="3" y="4" width="13" height="11" rx="2"/><path d="M7 20h12a2 2 0 0 0 2-2V9"/><path d="M6 11l3-2 2 2 2-1 3 3"/>',
+    compress2: '<path d="M4 8h16M4 16h16"/><path d="M12 3v5M9 6l3 3 3-3M12 21v-5M9 18l3-3 3 3"/>',
+    split2: '<path d="M12 3v5"/><path d="M12 16v5"/><rect x="4" y="8" width="16" height="8" rx="2"/>',
+    cmp: '<path d="M9 4H5v16h4"/><path d="M15 4h4v16h-4"/><path d="M10 9h4M10 15h4"/>',
+    blank: '<path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 13h6"/>',
+    resize: '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 8h8v8H8z"/>'
   };
   function ic(n) {
     return '<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" ' +
@@ -126,47 +132,54 @@ a{color:inherit}
 
   var L = {
     ar: {
-      lang: 'ar', dir: 'rtl',
-      toggle: 'English',
-      tag: 'أدوات PDF كاملة على تليفونك، من غير إنترنت.',
-      tag2: 'دمج، تقسيم، ضغط، قفل بكلمة سر، صور، نص — كله بيتم على جهازك.',
+      dir: 'rtl', toggle: 'English',
+      tag: '٢٦ أداة PDF على تليفونك، من غير إنترنت.',
+      tag2: 'تعدّل، توقّع، تحجب، تضغط، تقارن — كله على جهازك.',
       cta: 'نزّل APK',
-      meta: ['نسخة ' + VERSION, APK_SIZE_AR, 'أندرويد ٨ وأحدث'],
-      featTitle: '١٥ أداة', featSub: 'كلها شغالة أوفلاين ومن غير إعلانات',
-      feats: [
-        ['merge', 'دمج', 'اجمع كذا ملف بترتيبك'],
-        ['extract', 'استخراج صفحات', 'صفحات تختارها في ملف جديد'],
-        ['delete', 'حذف صفحات', 'شيل اللي مش محتاجه'],
-        ['reorder', 'ترتيب الصفحات', 'رتّب بالدوس'],
-        ['rotate', 'تدوير', 'لف الصفحات اللي تختارها'],
-        ['crop', 'قص الهوامش', 'شيل الهوامش الزيادة'],
-        ['split', 'تقسيم بمدى', '1-3، 4-6 إلى ملفات منفصلة'],
-        ['image', 'تحويل الصور إلى PDF', 'حوّل صور المعرض لملف'],
-        ['compress', 'ضغط الحجم', 'قلّل حجم الملف'],
-        ['toimg', 'تحويل PDF إلى صور', 'كل صفحة صورة JPG'],
-        ['text', 'استخراج النص', 'النص كله في ملف TXT'],
-        ['lock', 'قفل بكلمة سر', 'حماية الملف'],
-        ['unlock', 'إزالة القفل', 'افتح ملف مقفول'],
-        ['num', 'أرقام صفحات', 'رقم على كل صفحة'],
-        ['wm', 'علامة مائية', 'اسمك على كل صفحة']
+      meta: ['نسخة ' + VERSION, '٦٩٣ ك.ب', 'أندرويد ٨ وأحدث'],
+      featTitle: '٢٦ أداة', featSub: 'كلها شغالة أوفلاين ومن غير إعلانات',
+      tools: [
+        ['merge', 'دمج ملفات', 'اجمع كذا PDF في ملف واحد بترتيبك.'],
+        ['extract', 'استخراج صفحات', 'اختار الصفحات اللي عايزها وطلّعها في ملف جديد.'],
+        ['delete', 'حذف صفحات', 'شيل الصفحات الزيادة من الملف.'],
+        ['reorder', 'ترتيب الصفحات', 'دوس على الصفحات بالترتيب اللي تحبه.'],
+        ['rotate', 'تدوير', 'لف الصفحات المقلوبة أو الأفقية.'],
+        ['crop', 'قص الهوامش', 'شيل الهوامش البيضاء حوالين المحتوى.'],
+        ['split', 'تقسيم بمدى', '1-3، 4-6 ← كل مدى في ملف لوحده.'],
+        ['images', 'صور ← PDF', 'حوّل صور المعرض لملف PDF مرتب.'],
+        ['compress', 'ضغط الحجم', 'قلّل حجم الملف من غير ما تخسر الشكل.'],
+        ['pdf2img', 'PDF ← صور', 'كل صفحة تبقى صورة JPG في ZIP.'],
+        ['text', 'استخراج النص', 'النص كله في ملف TXT تقدر تنسخه.'],
+        ['protect', 'قفل بكلمة سر', 'حماية الملف بكلمة سر قبل ما تبعته.'],
+        ['unprotect', 'إزالة القفل', 'افتح ملف مقفول لو معاك كلمة السر.'],
+        ['numbers', 'أرقام صفحات', 'حط رقم على كل صفحة.'],
+        ['watermark', 'علامة مائية', 'اسمك أو اسم الشركة على كل صفحة.'],
+        ['sign', 'توقيع بالرسم', 'ارسم توقيعك بإيدك وحطه في المكان اللي تحبه.'],
+        ['addtext', 'إضافة نص', 'اكتب ملاحظة أو تعليق على أي صفحة.'],
+        ['addimage', 'إضافة صورة', 'حط ختم أو لوجو أو صورة فوق الصفحة.'],
+        ['highlight', 'تظليل', 'ظلّل الجزء المهم قبل ما تبعت الملف.'],
+        ['redact', 'حجب معلومات', 'غطّي بيانات حساسة، أو امسحها خالص من الملف.'],
+        ['extractimg', 'استخراج الصور', 'هات الصور المدمجة جوه الـPDF في ZIP.'],
+        ['tosize', 'ضغط لحجم معين', 'حدد الحجم اللي محتاجه (مثلاً ٥٠٠ ك.ب) وهو يوصلك له.'],
+        ['splitsize', 'تقسيم بحجم', 'قسّم الملف لأجزاء كل جزء بحجم معين.'],
+        ['compare', 'مقارنة ملفين', 'اعرف إيه اللي اتغير في النص بين نسختين.'],
+        ['blank', 'إزالة الصفحات الفارغة', 'شيل الصفحات البيضاء اللي مش ليها لازمة.'],
+        ['resize', 'مقاس الصفحة', 'وحّد المقاس على A4 أو Letter أو A5.']
       ],
-      plusTitle: 'Plyfold بلس',
-      price: '٩٩ جنيه', priceNote: 'مرة واحدة، مش اشتراك',
-      plusList: [
-        'الضغط القوي وتحويل PDF إلى صور واستخراج النص',
-        'قفل الملفات بكلمة سر وإزالة القفل',
-        'أرقام الصفحات والعلامة المائية',
-        'دمج من غير حد أقصى للعدد',
-        'ملفات بأي عدد صفحات',
-        'كل تحديثات النسخ الجاية ببلاش'
-      ],
-      plusCta: 'اطلب بلس على تيليجرام',
+      howTitle: 'إزاي تعملها',
+      plusTitle: 'Sheaf بلس',
+      plusLead: '«كل أداة ٣ مرات في اليوم» بتخلص في نص شغل واحد. بلس بيفتح الـ٢٦ أداة كلها من غير عدّاد، ومن غير حد لعدد الصفحات أو الملفات.',
+      plusList: ['استخدام غير محدود لكل أداة', 'ملفات بأي عدد صفحات، ودمج من غير حد', 'كل التحديثات الجاية على طول', 'دعم مباشر على تيليجرام'],
+      price: '٥٠ جنيه', priceNote: 'في الشهر',
+      plusCta: 'اشترك على تيليجرام',
       pay: 'الدفع فودافون كاش أو إنستا باي، والتفعيل بكود بيتبعتلك على تيليجرام.',
-      actTitle: 'تفعيل بلس',
-      steps: [
-        'كلّم حازم على تيليجرام وادفع فودافون كاش أو إنستا باي.',
-        'هيبعتلك كود تفعيل على نفس المحادثة.',
-        'افتح Plyfold ← بلس ← حط الكود ← فعّل. الكود بيتقفل على جهازك ومش بيشتغل على غيره.'
+      faqTitle: 'أسئلة شائعة',
+      faq: [
+        ['ملفاتي بتترفع على سيرفر؟', 'لأ. كل الأدوات بتشتغل جوه التطبيق على تليفونك. الإنترنت بيتستخدم في حاجتين بس: تفعيل الاشتراك، وعدّاد الاستخدام اليومي.'],
+        ['المجاني فيه إيه؟', 'كل الـ٢٦ أداة متاحة، كل أداة ٣ مرات في اليوم. بلس بيشيل العدّاد والحدود.'],
+        ['الاشتراك بيخلص إمتى؟', 'بعد ٣٠ يوم من التفعيل. التطبيق بيوريك باقي كام يوم وينبّهك قبل ما يخلص.'],
+        ['أغيّر موبايلي؟', 'كلّم حازم على تيليجرام وهو هينقل الكود لجهازك الجديد.'],
+        ['في خصم؟', 'لو جبت حد معاك، بتاخد كود خصم ٥٠٪ لأول شهر (٢٥ جنيه بدل ٥٠). كلّم حازم على تيليجرام.']
       ],
       supTitle: 'محتاج مساعدة؟',
       supText: 'كلّمنا على تيليجرام في أي وقت — بنرد على طول.',
@@ -174,47 +187,54 @@ a{color:inherit}
       foot: 'From R2'
     },
     en: {
-      lang: 'en', dir: 'ltr',
-      toggle: 'عربي',
-      tag: 'A full PDF toolkit on your phone, offline.',
-      tag2: 'Merge, split, compress, lock, images, text — everything runs on your device.',
+      dir: 'ltr', toggle: 'عربي',
+      tag: '26 PDF tools on your phone, offline.',
+      tag2: 'Edit, sign, redact, compress, compare — all on your device.',
       cta: 'Download APK',
-      meta: ['Version ' + VERSION, APK_SIZE, 'Android 8 and up'],
-      featTitle: '15 tools', featSub: 'All offline, no ads',
-      feats: [
-        ['merge', 'Merge', 'Combine files in your order'],
-        ['extract', 'Extract pages', 'Pick pages into a new file'],
-        ['delete', 'Delete pages', 'Remove what you do not need'],
-        ['reorder', 'Reorder pages', 'Tap to rearrange'],
-        ['rotate', 'Rotate', 'Turn the pages you pick'],
-        ['crop', 'Crop margins', 'Trim the extra edges'],
-        ['split', 'Split by range', '1-3, 4-6 to separate files'],
-        ['image', 'Images to PDF', 'Photos into one file'],
-        ['compress', 'Compress', 'Make the file smaller'],
-        ['toimg', 'PDF to images', 'Each page as a JPG'],
-        ['text', 'Extract text', 'The text as a TXT file'],
-        ['lock', 'Password lock', 'Protect the file'],
-        ['unlock', 'Remove lock', 'Open a locked file'],
-        ['num', 'Page numbers', 'A number on every page'],
-        ['wm', 'Watermark', 'Your name on every page']
+      meta: ['Version ' + VERSION, '693 KB', 'Android 8 and up'],
+      featTitle: '26 tools', featSub: 'All offline, no ads',
+      tools: [
+        ['merge', 'Merge', 'Combine several PDFs into one, in your order.'],
+        ['extract', 'Extract pages', 'Pick pages and save them as a new file.'],
+        ['delete', 'Delete pages', 'Remove the pages you do not need.'],
+        ['reorder', 'Reorder pages', 'Tap pages in the order you want.'],
+        ['rotate', 'Rotate', 'Turn sideways or upside-down pages.'],
+        ['crop', 'Crop margins', 'Trim the white borders around the content.'],
+        ['split', 'Split by range', '1-3, 4-6 into separate files.'],
+        ['images', 'Images to PDF', 'Turn gallery photos into one tidy PDF.'],
+        ['compress', 'Compress', 'Make the file smaller without ruining it.'],
+        ['pdf2img', 'PDF to images', 'Every page as a JPG inside a ZIP.'],
+        ['text', 'Extract text', 'All the text in a TXT file you can copy.'],
+        ['protect', 'Password lock', 'Protect the file before you send it.'],
+        ['unprotect', 'Remove lock', 'Open a locked file when you know the password.'],
+        ['numbers', 'Page numbers', 'A number on every page.'],
+        ['watermark', 'Watermark', 'Your name or company on every page.'],
+        ['sign', 'Draw signature', 'Draw your signature with your finger and place it anywhere.'],
+        ['addtext', 'Add text', 'Write a note or comment on any page.'],
+        ['addimage', 'Add image', 'Place a stamp, logo or photo on the page.'],
+        ['highlight', 'Highlight', 'Mark the important part before sending.'],
+        ['redact', 'Redact', 'Cover sensitive data, or remove it from the file completely.'],
+        ['extractimg', 'Extract images', 'Pull the images embedded in a PDF into a ZIP.'],
+        ['tosize', 'Compress to size', 'Set the size you need (say 500 KB) and it gets there.'],
+        ['splitsize', 'Split by size', 'Cut the file into parts of a set size.'],
+        ['compare', 'Compare files', 'See what changed in the text between two versions.'],
+        ['blank', 'Remove blank pages', 'Drop the empty pages nobody needs.'],
+        ['resize', 'Page size', 'Standardise on A4, Letter or A5.']
       ],
-      plusTitle: 'Plyfold Plus',
-      price: '99 EGP', priceNote: 'one time, not a subscription',
-      plusList: [
-        'Strong compression, PDF to images, text extraction',
-        'Password lock and unlock',
-        'Page numbers and watermark',
-        'Unlimited merge',
-        'Files of any page count',
-        'Every future update free'
-      ],
-      plusCta: 'Get Plus on Telegram',
+      howTitle: 'How it works',
+      plusTitle: 'Sheaf Plus',
+      plusLead: '"3 uses per tool a day" runs out in the middle of one job. Plus opens all 26 tools with no counter, and no page or file limits.',
+      plusList: ['Unlimited use of every tool', 'Any page count, unlimited merging', 'Every future update included', 'Direct support on Telegram'],
+      price: '50 EGP', priceNote: 'per month',
+      plusCta: 'Subscribe on Telegram',
       pay: 'Pay with Vodafone Cash or InstaPay; your activation code arrives on Telegram.',
-      actTitle: 'Activating Plus',
-      steps: [
-        'Message Hazem on Telegram and pay with Vodafone Cash or InstaPay.',
-        'He sends you an activation code in the same chat.',
-        'Open Plyfold, go to Plus, enter the code and activate. The code locks to your device and works nowhere else.'
+      faqTitle: 'FAQ',
+      faq: [
+        ['Do my files get uploaded?', 'No. Every tool runs inside the app on your phone. The internet is used for two things only: activating a subscription, and the daily usage counter.'],
+        ['What is free?', 'All 26 tools, 3 uses per tool per day. Plus removes the counter and the limits.'],
+        ['When does a subscription end?', '30 days after activation. The app shows the days left and warns you before it ends.'],
+        ['New phone?', 'Message Hazem on Telegram and he moves your code to the new device.'],
+        ['Any discount?', 'Bring a friend and you get a 50% code for the first month (25 EGP instead of 50). Message Hazem on Telegram.']
       ],
       supTitle: 'Need help?',
       supText: 'Message us on Telegram any time. We answer fast.',
@@ -225,27 +245,30 @@ a{color:inherit}
 
   function render(code) {
     var t = L[code];
-    document.documentElement.lang = t.lang;
+    document.documentElement.lang = code;
     document.documentElement.dir = t.dir;
-    document.title = 'Plyfold ' + VERSION;
+    document.title = 'Sheaf ' + VERSION;
 
-    var feats = t.feats.map(function (f) {
+    var cards = t.tools.map(function (f) {
       return '<div class="f"><div class="i">' + ic(f[0]) + '</div><div><b>' + f[1] + '</b><span>' + f[2] + '</span></div></div>';
     }).join('');
 
-    var steps = t.steps.map(function (s) { return '<li>' + s + '</li>'; }).join('');
+    var faq = t.faq.map(function (q) {
+      return '<li><b>' + q[0] + '</b><span>' + q[1] + '</span></li>';
+    }).join('');
+
     var plus = t.plusList.map(function (s) { return '<li>' + s + '</li>'; }).join('');
 
     document.getElementById('app').innerHTML =
       '<div class="bar fade">' +
-        '<div class="brand"><img src="icon.png" alt="Plyfold"><div><div class="nm">Plyfold</div>' +
+        '<div class="brand"><img src="icon.png" alt="Sheaf"><div><div class="nm">Sheaf</div>' +
           '<div class="ver">' + VERSION + '</div></div></div>' +
         '<button class="lang" id="langBtn">' + t.toggle + '</button>' +
       '</div>' +
 
       '<section class="hero fade">' +
         '<div class="ico"><img src="logo-mark.png" alt=""></div>' +
-        '<h1>Plyfold ' + VERSION + '</h1>' +
+        '<h1>Sheaf ' + VERSION + '</h1>' +
         '<p class="tag">' + t.tag + '</p>' +
         '<p class="tag2">' + t.tag2 + '</p>' +
         '<a class="cta" href="' + APK + '" download>' + DL_ICON + t.cta + '</a>' +
@@ -253,18 +276,20 @@ a{color:inherit}
       '</section>' +
 
       '<h2 class="sect">' + t.featTitle + '<small>' + t.featSub + '</small></h2>' +
-      '<div class="grid">' + feats + '</div>' +
+      '<div class="grid">' + cards + '</div>' +
 
       '<h2 class="sect">' + t.plusTitle + '</h2>' +
       '<section class="plus">' +
-        '<div class="pr"><b>' + t.price + '</b><span>' + t.priceNote + '</span></div>' +
+        '<h3>' + t.plusTitle + '</h3>' +
+        '<p class="lead">' + t.plusLead + '</p>' +
         '<ul>' + plus + '</ul>' +
+        '<div class="pr"><b>' + t.price + '</b><span>' + t.priceNote + '</span></div>' +
         '<a class="tg" href="' + TG + '" target="_blank" rel="noopener">' + TG_ICON + t.plusCta + '</a>' +
         '<p class="pay">' + t.pay + '</p>' +
       '</section>' +
 
-      '<h2 class="sect">' + t.actTitle + '</h2>' +
-      '<ol class="steps">' + steps + '</ol>' +
+      '<h2 class="sect">' + t.faqTitle + '</h2>' +
+      '<ul class="faq">' + faq + '</ul>' +
 
       '<h2 class="sect">' + t.supTitle + '</h2>' +
       '<div class="support">' +
@@ -277,7 +302,7 @@ a{color:inherit}
 
     document.getElementById('langBtn').addEventListener('click', function () {
       var next = code === 'ar' ? 'en' : 'ar';
-      try { localStorage.setItem('plyfold_lang', next); } catch (e) {}
+      try { localStorage.setItem('sheaf_lang', next); } catch (e) {}
       render(next);
       window.scrollTo({ top: 0, behavior: 'smooth' });
     });
@@ -285,7 +310,7 @@ a{color:inherit}
 
   var q = (location.search.match(/[?&]lang=(ar|en)/) || [])[1];
   var saved = null;
-  try { saved = localStorage.getItem('plyfold_lang'); } catch (e) {}
+  try { saved = localStorage.getItem('sheaf_lang'); } catch (e) {}
   var auto = (navigator.language || navigator.userLanguage || 'en').toLowerCase().indexOf('ar') === 0 ? 'ar' : 'en';
   render(q || saved || auto);
 })();
