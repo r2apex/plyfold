@@ -165,14 +165,16 @@ section{margin-top:52px}
 .faq p{margin:0;padding:0 16px 15px;font-size:13.6px;color:var(--muted);line-height:1.7}
 
 /* support */
-.support{display:flex;align-items:center;gap:14px;background:linear-gradient(180deg,#FFFFFF,#F2FAF7);border:1px solid #DDEBE4;
+.support{display:flex;flex-wrap:wrap;align-items:center;gap:12px 14px;background:linear-gradient(180deg,#FFFFFF,#F2FAF7);border:1px solid #DDEBE4;
   border-radius:16px;padding:16px;box-shadow:var(--shadow-sm)}
+.support>div{flex:1 1 150px;min-width:0}
 .support .ic{flex:none;width:44px;height:44px;border-radius:14px;background:#E8F6FE;color:#229ED9;
   display:grid;place-items:center}
 .support b{display:block;font-size:15px}
 .support p{margin:2px 0 0;font-size:13px;color:var(--muted)}
-.support a{margin-inline-start:auto;flex:none;background:#229ED9;color:#fff;border-radius:11px;
-  padding:10px 15px;font-size:13.5px;font-weight:800}
+.support a{margin-inline-start:0;flex:1 1 100%;text-align:center;background:#229ED9;color:#fff;border-radius:11px;
+  padding:11px 15px;font-size:13.5px;font-weight:800}
+@media(min-width:560px){.support{flex-wrap:nowrap}.support a{margin-inline-start:auto;flex:0 0 auto}}
 
 /* footer */
 .foot{margin:44px 0 34px;text-align:center;color:var(--muted);font-size:12.5px}
