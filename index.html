@@ -114,8 +114,8 @@ section{margin-top:52px}
 .plus-in{padding:26px 22px}
 .plus h3{margin:0;font-size:22px;font-weight:800;color:#6B4E00}
 .plus .lead{margin:8px 0 0;font-size:15px;line-height:1.7;color:#5A4600;max-width:44ch}
-.price{display:flex;align-items:baseline;gap:8px;margin-top:18px}
-.price b{font-size:34px;font-weight:800;color:#6B4E00;letter-spacing:-.5px}
+.price{display:flex;align-items:baseline;gap:8px;margin-top:18px;flex-wrap:wrap}
+.price b{font-size:34px;font-weight:800;color:#6B4E00;letter-spacing:-.5px;white-space:nowrap}
 .price span{font-size:13.5px;color:#7A5B00;font-weight:600}
 .cmp{width:100%;border-collapse:collapse;margin-top:18px;font-size:13.5px}
 .cmp th,.cmp td{padding:9px 6px;text-align:start;border-bottom:1px solid rgba(156,111,0,.16)}
@@ -470,7 +470,7 @@ section{margin-top:52px}
       '</section>' +
 
       '<section id="faq">' +
-        '<p class="s-head">FAQ</p>' +
+        '<p class="s-head">' + (code === 'en' ? 'Questions' : 'أسئلة') + '</p>' +
         '<h2 class="s-title">' + esc(t.faqTitle) + '</h2>' +
         '<div class="faq">' + faq + '</div>' +
       '</section>' +
