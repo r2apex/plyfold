@@ -139,10 +139,10 @@ html[dir="rtl"] .hdr-ctl{order:2}
   background:var(--hero-bg);
   border:1.5px solid var(--card-border);
   box-shadow:var(--card-shadow),0 0 0 6px var(--card-ring),inset 0 1px 0 rgba(255,255,255,.35)}
-.hero:before{content:"";position:absolute;inset:0 0 auto 0;height:6px;background:var(--hero-bar)}
+.hero:before{content:"";position:absolute;inset:0 0 auto 0;height:6px;background:var(--hero-bar);pointer-events:none}
 .hero:after{content:"";position:absolute;inset:auto auto -130px -70px;width:330px;height:330px;border-radius:50%;
-  background:var(--hero-glow)}
-.hero-in{position:relative;padding:30px 20px 26px;text-align:center}
+  background:var(--hero-glow);pointer-events:none}
+.hero-in{position:relative;z-index:1;padding:30px 20px 26px;text-align:center}
 .hero .mark{width:80px;height:80px;border-radius:23px;margin:0 auto 14px;background:var(--mark-bg);
   padding:9px;border:1px solid var(--mark-border);box-shadow:0 14px 28px -14px rgba(8,50,40,.4)}
 .hero .mark img{width:100%;height:100%;border-radius:17px}
@@ -532,7 +532,7 @@ section{margin-top:46px}
           '<div><span class="ver">v' + VERSION + '</span></div>' +
           '<p>' + esc(t.tag) + '</p>' +
           '<p class="sub">' + esc(t.sub) + '</p>' +
-          '<a class="cta" href="' + APK + '" download>' + DL + esc(t.cta) + '</a>' +
+          '<a class="cta" href="' + APK + '" download target="_blank" rel="noopener">' + DL + esc(t.cta) + '</a>' +
           '<div class="meta">' + t.meta.map(function (m) { return '<i>' + esc(m) + '</i>'; }).join('') + '</div>' +
         '</div>' +
       '</section>' +
