@@ -12,7 +12,7 @@ Sheaf is an Android app that does everyday PDF work on the device itself: merge,
 
 Landing page: **https://r2apex.github.io/sheaf/**
 
-Direct file: [sheaf-3.1.1.apk](sheaf-3.1.1.apk) · 1.0 MB · Android 8.0 or newer
+Direct file: [sheaf-3.1.2.apk](sheaf-3.1.2.apk) · 1.0 MB · Android 8.0 or newer
 
 Every release is signed with the same key, so a new version installs over the old one without uninstalling.
 
@@ -21,7 +21,7 @@ Every release is signed with the same key, so a new version installs over the ol
 | File | Purpose |
 | --- | --- |
 | `index.html` | The landing page (Arabic / English). |
-| `sheaf-3.1.1.apk` | The current release. |
+| `sheaf-3.1.2.apk` | The current release. |
 | `icon.png` | App icon used by the page. |
 | `logo-mark.png` | Logo shown in the page header and hero. |
 
