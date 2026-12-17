@@ -265,10 +265,9 @@ section{margin-top:46px}
 <main class="wrap" id="app"></main>
 <script>
 (function () {
-  var APK = 'https://r2apex.github.io/sheaf/sheaf-3.0.2.apk';
-  var VERSION = '3.0.2';
-  var SIZE = '1043 KB';
-  var TG = 'https://t.me/hazem_py';
+  var APK = 'https://r2apex.github.io/sheaf/sheaf-3.1.0.apk';
+  var VERSION = '3.1.0';
+  var SIZE = '1039 KB';
 
   var P = {
     merge:'<path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/>',
@@ -303,9 +302,6 @@ section{margin-top:46px}
     return '<svg viewBox="0 0 24 24" width="' + s + '" height="' + s + '" fill="none" stroke="currentColor" ' +
       'stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' + (P[name] || P.merge) + '</svg>';
   }
-  var TG_ICON = '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">' +
-    '<path d="M21.9 4.3c.3-1.2-.4-1.7-1.4-1.3L2.7 10.1c-1.2.5-1.2 1.2-.2 1.5l4.6 1.4 1.8 5.4c.2.6.4.8 1 .8.5 0 .7-.2 1-.5l2.4-2.3 4.6 3.4c.8.5 1.4.2 1.6-.8z"/>' +
-    '<path fill="#fff" d="M9.6 14.1l8-5-6.6 6-.3 3.1z"/></svg>';
   var DL = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" ' +
     'stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M5 21h14"/></svg>';
   var GL = '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" ' +
@@ -387,11 +383,7 @@ section{margin-top:46px}
             'افتح Sheaf ← بلس ← حط الكود. الكود بيتقفل على جهازك لمدة شهر.'],
     faqTitle: 'أسئلة شائعة',
     faq: [
-      ['ملفاتي بتترفع على سيرفر؟', 'لأ. الأدوات كلها شغالة جوه التطبيق على تليفونك. الإنترنت بيتستخدم في حاجتين بس: تفعيل الاشتراك، وعدّاد الاستخدام اليومي.'],
-      ['المجاني فيه إيه بالظبط؟', 'كل الـ٢٦ أداة، كل أداة ٣ مرات في اليوم، وملفات لحد ٥٠ صفحة ودمج لحد ٣ ملفات.'],
-      ['الاشتراك بيخلص إمتى؟', 'بعد ٣٠ يوم من التفعيل. التطبيق بيوريك باقي كام يوم وينبّهك قبل ما يخلص.'],
-      ['أغيّر موبايلي؟', 'كلّم المسؤول على تيليجرام وهو هينقل الكود لجهازك الجديد.'],
-      ['في خصم؟', 'لو جبت حد معاك، بتاخد كود خصم ٥٠٪ لأول شهر (٢٥ جنيه بدل ٥٠).'],
+      ['ملفاتي بتترفع على سيرفر؟', 'لأ. الأدوات كلها شغالة جوه التطبيق على تليفونك، والتطبيق مش بيطلب إذن إنترنت أصلاً.'],
       ['بيشتغل على أي أندرويد؟', 'أندرويد ٨ وأحدث، والحجم ٦٩٣ كيلوبايت بس.']
     ],
     supTitle: 'محتاج مساعدة؟',
@@ -474,7 +466,6 @@ section{margin-top:46px}
       ['What exactly is free?', 'All 26 tools, 3 uses per tool per day, files up to 50 pages, and merging up to 3 files.'],
       ['When does the subscription end?', '30 days after activation. The app shows the days left and warns you before it ends.'],
       ['New phone?', 'Message the owner on Telegram and we move the code to your new device.'],
-      ['Any discount?', 'Bring a friend and you get a 50% code for the first month (25 EGP instead of 50).'],
       ['Which phones?', 'Android 8 and up, and the app is only 1035 KB.']
     ],
     supTitle: 'Need help?',
@@ -555,37 +546,10 @@ section{margin-top:46px}
         groups +
       '</section>' +
 
-      '<section id="plus">' +
-        '<p class="s-head">' + esc(t.plusKicker) + '</p>' +
-        '<div class="plus"><div class="plus-in">' +
-          '<h3>' + esc(t.plusTitle) + '</h3>' +
-          '<p class="lead">' + esc(t.plusLead) + '</p>' +
-          '<div class="price"><b>' + esc(t.price) + '</b><span>' + esc(t.priceNote) + '</span></div>' +
-          '<table class="cmp"><thead><tr>' + t.cmpHead.map(function (h) { return '<th>' + esc(h) + '</th>'; }).join('') +
-            '</tr></thead><tbody>' + cmp + '</tbody></table>' +
-          '<a class="tg" href="' + TG + '" target="_blank" rel="noopener">' + TG_ICON + esc(t.plusCta) + '</a>' +
-          '<p class="pay">' + esc(t.pay) + '</p>' +
-        '</div></div>' +
-      '</section>' +
-
-      '<section id="how">' +
-        '<p class="s-head">' + (code === 'en' ? 'Activation' : 'التفعيل') + '</p>' +
-        '<h2 class="s-title">' + esc(t.stepsTitle) + '</h2>' +
-        '<ol class="steps">' + steps + '</ol>' +
-      '</section>' +
-
       '<section id="faq">' +
         '<p class="s-head">' + (code === 'en' ? 'Questions' : 'أسئلة') + '</p>' +
         '<h2 class="s-title">' + esc(t.faqTitle) + '</h2>' +
         '<div class="faq">' + faq + '</div>' +
-      '</section>' +
-
-      '<section id="support">' +
-        '<div class="support">' +
-          '<div class="ic">' + TG_ICON + '</div>' +
-          '<div><b>' + esc(t.supName) + '</b><p>' + esc(t.supText) + '</p></div>' +
-          '<a href="' + TG + '" target="_blank" rel="noopener">' + esc(t.supBtn) + '</a>' +
-        '</div>' +
       '</section>' +
 
       '<footer class="foot"><b>' + esc(t.foot) + '</b></footer>';
